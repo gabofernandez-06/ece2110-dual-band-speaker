@@ -8,7 +8,7 @@ Breadboarded dual-band analog audio system built for GWU ECE 2110 (Fall 2025), s
 
 ## Documentation & Audit Notes
 - [`docs/archive/Final_Lab_Report_ECE_2110.pdf`](docs/archive/Final_Lab_Report_ECE_2110.pdf)
-- [`docs/archive/ECE_2110_Circuit_Theory_Final_Project.pptx`](docs/archive/ECE_2110_Circuit_Theory_Final_Project.pptx)
+- [`docs/archive/ECE_2110_Circuit_Theory_Final_Project.pdf`](docs/archive/ECE_2110_Circuit_Theory_Final_Project.pdf)
 - [`docs/AUDIT_NOTES.md`](docs/AUDIT_NOTES.md)
 
 ## Hardware Build
