@@ -13,3 +13,8 @@ Breadboarded dual-band analog audio system built for GWU ECE 2110 (Fall 2025), s
 
 ## Hardware Build
 ![TackleMAX breadboard circuit](media/breadboard_circuit.jpeg)
+
+- [`docs/archive/ECE_2110_Circuit_Theory_Final_Project.pdf`](docs/archive/ECE_2110_Circuit_Theory_Final_Project.pdf) (inline-viewable slide deck)
+
+## Hardware Build
+![TackleMAX breadboard circuit](media/breadboard_circuit.jpeg)
