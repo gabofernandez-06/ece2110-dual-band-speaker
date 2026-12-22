@@ -4,7 +4,7 @@ Breadboarded dual-band analog audio system built for GWU ECE 2110 (Fall 2025), s
 
 ## Team & Credits
 - **Gabriel Fernandez Rodriguez** — Computer Engineering
-- **Kristian Byrd** — Biomedical Engineering (co-presenter on final deck)
+- **Kristian Byrd** — Biomedical Engineering (co-presenter/ Teammate)
 
 ## Documentation & Audit Notes
 - [`docs/archive/Final_Lab_Report_ECE_2110.pdf`](docs/archive/Final_Lab_Report_ECE_2110.pdf)
